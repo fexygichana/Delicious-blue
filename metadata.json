@@ -1,0 +1,5 @@
+{
+  "name": "MindWell Correlator",
+  "description": "A mental health application for daily sentiment and sleep correlation, featuring a mandatory safety hand-off to a human professional in cases of detected distress.",
+  "requestFramePermissions": []
+}
